@@ -56,6 +56,7 @@ export const EDITOR_PROCESS_MAP_OSX: EDITOR_PROCESS_MAP = {
   phpstorm: ['/PhpStorm.app/Contents/MacOS/phpstorm'],
   pycharm: ['/PyCharm.app/Contents/MacOS/pycharm'],
   idea: ['/IntelliJ IDEA.app/Contents/MacOS/idea'],
+  openidea: ['/OpenIDEA.app/Contents/MacOS/openidea'],
   codium: ['/VSCodium.app/Contents/MacOS/Electron'],
   goland: ['/GoLand.app/Contents/MacOS/goland'],
   colin: ['/CLion.app/Contents/MacOS/clion'],

@@ -1,3 +1,7 @@
+## Next
+
+- 🎉: Add OpenIDEA editor support [#55](https://github.com/zh-lx/launch-ide/issues/55)
+
 ## 1.4.10 2026-09-11
 
 - 🐛: Support new Qoder process names [#53](https://github.com/zh-lx/launch-ide/pull/53)

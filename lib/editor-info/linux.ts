@@ -18,6 +18,7 @@ export const EDITOR_PROCESS_MAP_LINUX: EDITOR_PROCESS_MAP = {
   phpstorm: ['phpstorm', 'phpstorm.sh'],
   pycharm: ['pycharm', 'pycharm.sh'],
   idea: ['idea', 'idea.sh'],
+  openidea: ['openidea'],
   codium: ['vscodium'],
   goland: ['goland'],
   brackets: ['Brackets'],

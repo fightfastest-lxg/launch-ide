@@ -141,6 +141,11 @@ function getFormatByEditor(params: GetEditorFormatParams) {
         ...(openWindowParams ? [openWindowParams] : []),
         `${FormatFile}:${FormatLine}:${FormatColumn}`,
       ];
+    // OpenIDEA accepts `--line/--column` followed by a positional file in both
+    // its GUI executable and its `openidea` command. The project is resolved
+    // from the file path, so no workspace argument is needed here.
+    case 'openidea':
+      return ['--line', FormatLine, '--column', FormatColumn, FormatFile];
     case 'appcode':
     case 'clion':
     case 'clion64':

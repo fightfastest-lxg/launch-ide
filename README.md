@@ -249,6 +249,13 @@ interface LaunchIDEParams {
         <td>✅</td>
     </tr>
     <tr>
+        <td><a href="https://openidea.sh/" target="_blank">OpenIDEA</a></td>
+        <td>openidea</td>
+        <td>✅</td>
+        <td>✅</td>
+        <td>✅</td>
+    </tr>
+    <tr>
         <td><a href="https://brackets.io/" target="_blank">Brackets</a></td>
         <td>brackets</td>
         <td>✅</td>

@@ -18,6 +18,7 @@ export type Editor =
   | 'hbuilder'
   | 'idea'
   | 'notepad'
+  | 'openidea'
   | 'phpstorm'
   | 'pycharm'
   | 'qoder'

@@ -23,6 +23,7 @@ export const EDITOR_PROCESS_MAP_WIN: EDITOR_PROCESS_MAP = {
   phpstorm: ['phpstorm.exe', 'phpstorm64.exe'],
   pycharm: ['pycharm.exe', 'pycharm64.exe'],
   idea: ['idea.exe', 'idea64.exe'],
+  openidea: ['OpenIDEA.exe', 'openidea.exe'],
   codium: ['VSCodium.exe'],
   goland: ['goland.exe', 'goland64.exe'],
   colin: ['clion.exe', 'clion64.exe'],
