@@ -22,8 +22,10 @@ export const EDITOR_PROCESS_MAP_WIN: EDITOR_PROCESS_MAP = {
   ],
   phpstorm: ['phpstorm.exe', 'phpstorm64.exe'],
   pycharm: ['pycharm.exe', 'pycharm64.exe'],
-  idea: ['idea.exe', 'idea64.exe'],
+  // Keep openidea before idea: 'OpenIDEA.exe' ends with 'idea.exe', so a later
+  // entry would be shadowed by IntelliJ IDEA during basename resolution.
   openidea: ['OpenIDEA.exe', 'openidea.exe'],
+  idea: ['idea.exe', 'idea64.exe'],
   codium: ['VSCodium.exe'],
   goland: ['goland.exe', 'goland64.exe'],
   colin: ['clion.exe', 'clion64.exe'],
