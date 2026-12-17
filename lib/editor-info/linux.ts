@@ -1,6 +1,9 @@
 import { EDITOR_PROCESS_MAP } from '../type';
 
 export const EDITOR_PROCESS_MAP_LINUX: EDITOR_PROCESS_MAP = {
+  // Put openidea first so it wins over other running IDEs. It must also stay
+  // before idea because 'openidea' ends with 'idea'.
+  openidea: ['openidea'],
   kiro: ['kiro'],
   antigravity: ['antigravity'],
   webstorm: ['webstorm', 'webstorm.sh'],
@@ -17,9 +20,6 @@ export const EDITOR_PROCESS_MAP_LINUX: EDITOR_PROCESS_MAP = {
   hbuilder: ['hbuilderx', 'hbuilderx.sh'],
   phpstorm: ['phpstorm', 'phpstorm.sh'],
   pycharm: ['pycharm', 'pycharm.sh'],
-  // Keep openidea before idea: 'openidea' ends with 'idea', so a later entry
-  // would be shadowed by IntelliJ IDEA during basename resolution.
-  openidea: ['openidea'],
   idea: ['idea', 'idea.sh'],
   codium: ['vscodium'],
   goland: ['goland'],

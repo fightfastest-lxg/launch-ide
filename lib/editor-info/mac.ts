@@ -1,6 +1,8 @@
 import { EDITOR_PROCESS_MAP } from '../type';
 
 export const EDITOR_PROCESS_MAP_OSX: EDITOR_PROCESS_MAP = {
+  // Put openidea first so it wins over other running IDEs.
+  openidea: ['/OpenIDEA.app/Contents/MacOS/openidea'],
   kiro: ['/Kiro.app/Contents/MacOS/Electron', '/Kiro.app/Contents/MacOS/Kiro'],
   cursor: ['/Cursor.app/Contents/MacOS/Cursor'],
   comate: [
@@ -55,7 +57,6 @@ export const EDITOR_PROCESS_MAP_OSX: EDITOR_PROCESS_MAP = {
   hbuilder: ['/HBuilderX.app/Contents/MacOS/HBuilderX'],
   phpstorm: ['/PhpStorm.app/Contents/MacOS/phpstorm'],
   pycharm: ['/PyCharm.app/Contents/MacOS/pycharm'],
-  openidea: ['/OpenIDEA.app/Contents/MacOS/openidea'],
   idea: ['/IntelliJ IDEA.app/Contents/MacOS/idea'],
   codium: ['/VSCodium.app/Contents/MacOS/Electron'],
   goland: ['/GoLand.app/Contents/MacOS/goland'],

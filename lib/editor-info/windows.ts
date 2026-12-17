@@ -1,6 +1,9 @@
 import { EDITOR_PROCESS_MAP } from '../type';
 
 export const EDITOR_PROCESS_MAP_WIN: EDITOR_PROCESS_MAP = {
+  // Put openidea first so it wins over other running IDEs. It must also stay
+  // before idea because 'OpenIDEA.exe' ends with 'idea.exe'.
+  openidea: ['OpenIDEA.exe', 'openidea.exe'],
   kiro: ['Kiro.exe'],
   antigravity: ['Antigravity.exe'],
   webstorm: ['webstorm.exe', 'webstorm64.exe'],
@@ -22,9 +25,6 @@ export const EDITOR_PROCESS_MAP_WIN: EDITOR_PROCESS_MAP = {
   ],
   phpstorm: ['phpstorm.exe', 'phpstorm64.exe'],
   pycharm: ['pycharm.exe', 'pycharm64.exe'],
-  // Keep openidea before idea: 'OpenIDEA.exe' ends with 'idea.exe', so a later
-  // entry would be shadowed by IntelliJ IDEA during basename resolution.
-  openidea: ['OpenIDEA.exe', 'openidea.exe'],
   idea: ['idea.exe', 'idea64.exe'],
   codium: ['VSCodium.exe'],
   goland: ['goland.exe', 'goland64.exe'],
